@@ -14,6 +14,8 @@ Le menu avec des liens permettant de naviguer sur tout le site :
 
 ## Page d'accueil 
 
+Redirection sur la page d'accueil en cliquant sur le titre "Noémie Beaujean".
+
 Section "MOVIE" : Affichage des trois dernières vidéos YouTube.
 
 Section "NEWS" : Affichage des quatre dernières nouveautés. 
