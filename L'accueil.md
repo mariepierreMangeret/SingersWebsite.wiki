@@ -11,3 +11,4 @@ Le menu avec des liens permettant de naviguer sur tout le site :
 * Boutique
 * Contact 
 * Inscription
+
