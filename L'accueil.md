@@ -15,4 +15,5 @@ Le menu avec des liens permettant de naviguer sur tout le site :
 ## Page d'accueil 
 
 Section "MOVIE" : Affichage des trois dernières vidéos YouTube.
+
 Section "NEWS" : Affichage des quatre dernières nouveautés. 
