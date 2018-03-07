@@ -1,1 +1,13 @@
-![Accueil](https://zupimages.net/up/18/10/chh7.png)
+![Accueil](https://zupimages.net/up/18/10/7gvs.png)
+
+Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant :
+
+Le menu avec des liens permettant de naviguer sur tout le site :
+* Nouveautés
+* Biographie
+* Discographie 
+* Blog
+* Fanclub
+* Boutique
+* Contact 
+* Inscription
