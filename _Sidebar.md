@@ -1,4 +1,4 @@
-- [Accueil](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Accueil)
+- [Accueil](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Home)
 ### Présentation du projet
 - [L'accueil](https://github.com/mariepierreMangeret/SingersWebsite/wiki/L'accueil)
 - [Nouveautés](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Nouveaut%C3%A9s)
