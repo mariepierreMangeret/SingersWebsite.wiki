@@ -1,4 +1,4 @@
-![Accueil](https://zupimages.net/up/18/10/7gvs.png)
+![Accueil](http://www.image-heberg.fr/files/15208951521726575405.png)
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant :
 
