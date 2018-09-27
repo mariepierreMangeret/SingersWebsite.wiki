@@ -1,4 +1,4 @@
-![Accueil](http://www.image-heberg.fr/files/15208951521726575405.png)
+![Accueil](https://nsa39.casimages.com/img/2018/09/27/180927040334140325.png)
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant :
 
@@ -7,15 +7,16 @@ Le menu avec des liens permettant de naviguer sur tout le site :
 * Biographie
 * Discographie 
 * Blog
-* Fanclub
 * Boutique
 * Contact 
 * Inscription
 
 ## Page d'accueil 
 
-Redirection sur la page d'accueil en cliquant sur le titre "Noémie Beaujean".
+Bannière : Vidéo + Image dernier single.
 
-Section "MOVIE" : Affichage des trois dernières vidéos YouTube.
+Redirection sur la page d'accueil en cliquant sur le logo "Noémie Beaujean".
 
-Section "NEWS" : Affichage des quatre dernières nouveautés. 
+Section "MOVIE" : Affichage des quatre dernières vidéos YouTube, avec affichage sous forme de pop-up. La vidéo se lance automatiquement et s'arrête lorsque l'on quitte la vidéo.
+
+Section "NEWS" : Affichage des trois dernières nouveautés. 
