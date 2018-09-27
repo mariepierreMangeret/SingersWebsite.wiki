@@ -7,6 +7,6 @@
 Lorsque l'utilisateur est connecté, la barre de navigation change : 
 
 ### Utilisateur non connecté
-![avant](https://zupimages.net/up/18/10/w5o2.png)
+![avant](https://nsa39.casimages.com/img/2018/09/27/180927053031624041.png)
 ### Utilisateur connecté
-![apres](https://zupimages.net/up/18/10/k5ji.png)
+![apres](https://nsa39.casimages.com/img/2018/09/27/180927053006625875.png)
