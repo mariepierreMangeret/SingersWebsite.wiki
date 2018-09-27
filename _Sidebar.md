@@ -5,6 +5,7 @@
 - [Biographie](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Biographie)
 - [Discographie](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Discographie)
 - [Blog](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Blog)
+- [Boutique](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Boutique)
 - [Contact](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Contact)
 - [Profil](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Profil)
 - [Inscription / Connection](https://github.com/mariepierreMangeret/SingersWebsite/wiki/Inscription---Connection)
