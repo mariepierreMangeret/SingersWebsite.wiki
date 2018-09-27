@@ -9,10 +9,10 @@ Lorsque l'on clique sur le titre d'un produit, nous accédons à la fiche détai
 ![Panier](https://nsa39.casimages.com/img/2018/09/27/180927054210797014.png)
 
 ## Etape "Adresse de livraison"
-![Adresse](https://nsa39.casimages.com/img/2018/09/27/18092705425651538.png)
+![Adresse](https://nsa39.casimages.com/img/2018/09/27/180927054553961501.png)
 
 ## Etape "Méthode de livraison"
 ![Methode](https://nsa39.casimages.com/img/2018/09/27/1809270543105957.png)
 
 ## Etape "Paiement"
-![Paiement](https://nsa39.casimages.com/img/2018/09/27/180927054322783020.png)
+![Paiement](https://nsa39.casimages.com/img/2018/09/27/18092705453230771.png)
