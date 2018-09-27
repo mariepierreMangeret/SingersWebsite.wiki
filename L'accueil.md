@@ -1,4 +1,4 @@
-![Accueil](https://nsa39.casimages.com/img/2018/09/27/180927040334140325.png)
+![Accueil](https://nsa39.casimages.com/img/2018/09/27//180927045053766921.png)
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant :
 
